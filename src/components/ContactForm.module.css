@@ -1,0 +1,75 @@
+.form {
+  display: grid;
+  max-width: 40rem;
+  gap: 1.5rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.field label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  border-color: var(--ink);
+  outline-offset: 2px;
+}
+
+.field [aria-invalid="true"] {
+  border-color: var(--accent);
+}
+
+.fieldError {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.error,
+.success {
+  display: grid;
+  max-width: 40rem;
+  gap: 0.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 2px solid var(--accent);
+  background: var(--soft);
+  font-weight: 700;
+}
+
+.success {
+  font-family: var(--font-fraunces), serif;
+  font-size: 1.5rem;
+  font-weight: 560;
+}
+
+.form button {
+  justify-self: start;
+}
+
+.form button:disabled {
+  cursor: progress;
+  opacity: 0.6;
+  transform: none;
+}

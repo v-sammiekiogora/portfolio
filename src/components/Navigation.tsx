@@ -8,6 +8,7 @@ const links = [
   { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Now", href: "/now" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function Navigation() {
@@ -79,15 +80,6 @@ export function Navigation() {
                 </li>
               );
             })}
-            <li>
-              <Link
-                className="nav-link"
-                href="/#contact"
-                onClick={closeMenu}
-              >
-                Contact
-              </Link>
-            </li>
             <li>
               <a
                 className="nav-link"

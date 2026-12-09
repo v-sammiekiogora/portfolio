@@ -12,6 +12,7 @@ const routes = [
   "/about",
   "/now",
   "/notes",
+  "/contact",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

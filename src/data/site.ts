@@ -1,3 +1,10 @@
+// Public Formspree form ID (the part after /f/). Override at build time with
+// NEXT_PUBLIC_FORMSPREE_FORM_ID; set it to "off" to show the email fallback.
+const defaultFormId = "xvkrzrwa";
+const rawFormId =
+  process.env.NEXT_PUBLIC_FORMSPREE_FORM_ID?.trim() || defaultFormId;
+const formspreeFormId = /^[A-Za-z0-9]+$/.test(rawFormId) && rawFormId !== "off" ? rawFormId : "";
+
 export const site = {
   name: "Sammy Mati",
   shortName: "SM",
@@ -10,6 +17,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/sammy-mati/",
   autobuddy:
     "https://medium.com/design-bootcamp/ux-case-study-designing-an-auto-garage-mobile-app-4abc11be152f",
+  formspreeFormId,
   description:
     "Sammy Mati turns user and customer workflows into solutions that work.",
 };

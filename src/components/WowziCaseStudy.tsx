@@ -29,19 +29,6 @@ const decisions = [
   },
 ];
 
-const creatorScreens = [
-  {
-    src: "/work/wowzi/creator-verification.png",
-    alt: "Wowzi creator app identity-verification flow",
-    height: 1315,
-  },
-  {
-    src: "/work/wowzi/creator-socials.png",
-    alt: "Wowzi creator app screen for linking social profiles",
-    height: 1314,
-  },
-];
-
 function SectionHeader({ eyebrow, title }: { eyebrow: string; title: string }) {
   return (
     <div className={styles.sectionHeader}>
@@ -117,19 +104,18 @@ export function WowziCaseStudy() {
             <h3>Needed simpler campaign management.</h3>
           </article>
         </div>
-        <div className={styles.creatorScreens}>
-          {creatorScreens.map((screen) => (
-            <figure key={screen.src}>
-              <Image
-                alt={screen.alt}
-                height={screen.height}
-                sizes="(min-width: 850px) 24vw, 65vw"
-                src={`${basePath}${screen.src}`}
-                width={650}
-              />
-            </figure>
-          ))}
-        </div>
+        <figure className={styles.campaignScreen}>
+          <Image
+            alt="Wowzi campaign setup: filtering and selecting creators by platform, age, gender and location, with personal details redacted"
+            height={1194}
+            sizes="(min-width: 850px) 60vw, 90vw"
+            src={`${basePath}/work/wowzi/advertiser-campaign-creation.jpg`}
+            width={1600}
+          />
+          <figcaption>
+            Campaign setup: brands filter and pick creators
+          </figcaption>
+        </figure>
       </section>
 
       <section className={`site-shell ${styles.section}`}>

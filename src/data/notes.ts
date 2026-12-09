@@ -1,8 +1,6 @@
 export const noteTopics = [
-  "Product observations",
+  "Customer workflows",
   "Developer learning",
   "AI and discovery",
-  "Data and evidence",
-  "UX and information architecture",
   "Lessons from building",
 ];

@@ -18,7 +18,7 @@ export default function NotesPage() {
       <PageHeader
         eyebrow="Notes"
         title="Things I’ve been thinking about"
-        intro="This will be a place for observations, working theories, discoveries, and lessons from making things. It is deliberately quiet until there is something real to publish."
+        intro="Observations and lessons from building. Quiet until there’s something real to publish."
       />
 
       <section className="site-shell pb-16 sm:pb-24">
@@ -31,9 +31,7 @@ export default function NotesPage() {
           </div>
           <div className="bg-paper p-6 sm:p-10">
             <p className="max-w-2xl text-lg leading-relaxed">
-              I’m building a native writing archive rather than filling this
-              page with article-shaped placeholders. When a note is ready, it
-              will appear here with a clear date and a useful point of view.
+              Dated notes will appear here when they’re ready.
             </p>
           </div>
         </div>

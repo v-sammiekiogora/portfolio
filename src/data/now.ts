@@ -7,31 +7,26 @@ export const nowItems: NowItem[] = [
   {
     label: "Building",
     value:
-      "GitHub Learn — especially how people discover what to learn and move from curiosity to making.",
+      "GitHub Learn: how people find what to learn next.",
   },
   {
     label: "Thinking",
     value:
-      "How product teams can make complexity visible without making the experience feel complicated.",
+      "Making complexity visible without making products complicated.",
   },
   {
     label: "Learning",
     value:
-      "Data science, AI, experimentation, and a few new ways of approaching product questions.",
+      "Data science, AI, and experimentation.",
   },
   {
     label: "Exploring",
     value:
-      "How AI changes learning and the way people interact with technology.",
-  },
-  {
-    label: "Reading",
-    value:
-      "A reading list will appear here when there is something genuinely worth recommending.",
+      "How AI changes learning.",
   },
   {
     label: "Outside work",
     value:
-      "Family life, farming, football, hiking, interesting places, and paying more attention to the details around me.",
+      "Family, farming, football, hiking, travel.",
   },
 ];

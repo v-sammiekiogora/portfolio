@@ -7,7 +7,7 @@ const projects = [
     title: "Wowzi",
     eyebrow: "Lead Product Management · Creator commerce",
     summary:
-      "Evolving an established two-sided platform—and the way it was built.",
+      "Creator and brand workflows turned into product.",
     href: "/work/creator-commerce",
   },
   {
@@ -15,7 +15,7 @@ const projects = [
     title: "AutoBuddy",
     eyebrow: "Product · UX · Africa",
     summary:
-      "Turning an auto garage’s everyday operations into one product concept.",
+      "Garage field research turned into a tested prototype.",
     href: "/work/autobuddy",
   },
 ];

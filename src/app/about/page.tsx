@@ -5,17 +5,17 @@ import { expertise, site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "A concise introduction to Sammy Mati, his product practice, and the interests that shape his work.",
+    "Sammy Mati: product practice, ways of working, and life beyond work.",
   alternates: {
     canonical: `${site.url}/about`,
   },
 };
 
 const principles = [
-  "Start with the problem",
-  "Follow the evidence",
-  "Make complexity visible",
-  "Stay close to the user",
+  "Listen first",
+  "Scope the real problem",
+  "Make trade-offs visible",
+  "Build, test, learn",
 ];
 
 export default function AboutPage() {
@@ -24,36 +24,29 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About"
         title="A person, not a profile"
-        intro="I’m Sammy Mati. I like figuring out how things work, why they don’t, and how they could work better."
+        intro="I’m Sammy Mati. I figure out how things work, why they don’t, and how to make them better."
       />
 
       <section className="site-shell section-rule compact-section about-brief">
         <div className="about-story">
           <p>
-            My work has moved across software, QA, product management, UX,
-            data, AI, developer experiences, and technology platforms. That
-            range helps me see both the system and the person trying to use it.
+            Software, QA, product, UX, data, and AI taught me to see both the
+            system and the person using it.
           </p>
-          <p>
-            Today, I work on GitHub Learn, thinking about how developers
-            discover learning and move from curiosity to making.
-          </p>
+          <p>Today I work on GitHub Learn.</p>
         </div>
         <dl className="about-facts">
           <div>
             <dt>Experience</dt>
-            <dd>10+ years across product and technology</dd>
+            <dd>10+ years in product and technology</dd>
           </div>
           <div>
             <dt>Interested in</dt>
-            <dd>Products, developer experiences, data, AI, and learning</dd>
+            <dd>Customer workflows, developer experiences, data, AI</dd>
           </div>
           <div>
             <dt>Outside work</dt>
-            <dd>
-              Farming, football, hiking, interesting places, and details worth
-              noticing
-            </dd>
+            <dd>Farming, football, hiking, travel</dd>
           </div>
         </dl>
       </section>

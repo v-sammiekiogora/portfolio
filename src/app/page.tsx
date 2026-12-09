@@ -47,27 +47,25 @@ export default function Home() {
           <div>
             <p className="eyebrow">In brief</p>
             <h2 className="display compact-title">
-              Product thinking grounded in how things actually work.
+              From workflow to working solution.
             </h2>
           </div>
           <p className="compact-copy">
-            I like making complicated systems clearer and more useful —
-            following the evidence, understanding the trade-offs, and staying
-            close to the people using the product.
+            Every project starts with the people doing the work.
           </p>
         </div>
         <dl className="fact-strip">
           <div>
             <dt>10+</dt>
-            <dd>years across product and technology</dd>
+            <dd>years in product and technology</dd>
           </div>
           <div>
             <dt>Now</dt>
-            <dd>shaping discovery and learning on GitHub</dd>
+            <dd>GitHub Learn</dd>
           </div>
           <div>
-            <dt>Focus</dt>
-            <dd>technology, data, AI, and people</dd>
+            <dt>Range</dt>
+            <dd>software, QA, product, data, AI</dd>
           </div>
         </dl>
       </section>
@@ -76,7 +74,7 @@ export default function Home() {
         <div className="compact-heading">
           <div>
             <p className="eyebrow">Selected work</p>
-            <h2 className="display compact-title">A few things worth opening.</h2>
+            <h2 className="display compact-title">Proof, not promises.</h2>
           </div>
           <Link className="text-link compact-link" href="/work">
             View all work →
@@ -111,8 +109,7 @@ export default function Home() {
               </h3>
             </div>
             <p>
-              A mobile-first automotive garage management concept with a
-              published UX case study.
+              Garage field research turned into a tested prototype.
             </p>
             <Link
               className="work-list-arrow"
@@ -128,11 +125,7 @@ export default function Home() {
       <section className="site-shell section-rule compact-section compact-close">
         <div>
           <p className="eyebrow">How I work</p>
-          <h2 className="display compact-title">Curious, evidence-led, practical.</h2>
-          <p className="compact-copy">
-            Start with the problem. Make the complexity visible. Stay close to
-            the people using the product. Ship, learn, and improve.
-          </p>
+          <h2 className="display compact-title">Listen. Scope. Build. Test.</h2>
           <Link className="text-link compact-link" href="/about">
             More about me →
           </Link>
@@ -140,10 +133,7 @@ export default function Home() {
         <div>
           <p className="eyebrow">Right now</p>
           <h2 className="display compact-title">GitHub Learn.</h2>
-          <p className="compact-copy">
-            Thinking about how developers discover what to learn and move from
-            curiosity to making.
-          </p>
+          <p className="compact-copy">How developers find what to learn next.</p>
           <Link className="text-link compact-link" href="/now">
             What I’m up to →
           </Link>

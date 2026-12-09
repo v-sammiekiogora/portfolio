@@ -76,6 +76,12 @@ export default async function WorkDetailPage({ params }: WorkPageProps) {
       </header>
 
       <div className="site-shell border-t border-line">
+        {item.sections.length === 0 && (
+          <p className="my-10 max-w-3xl border-l-2 border-accent bg-soft px-4 py-3 text-sm font-bold text-muted sm:my-14">
+            In progress. No details or outcomes are claimed until they can be
+            sourced.
+          </p>
+        )}
         {item.sections.map((section, index) => (
           <section
             className="grid gap-6 border-b border-line py-10 sm:grid-cols-[0.4fr_1.6fr] sm:py-14"

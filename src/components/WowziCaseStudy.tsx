@@ -12,76 +12,35 @@ const scale = [
   ["Global brands", "Coca-Cola · WPP · Mastercard · Netflix · P&G"],
 ];
 
-const discoveryProcess = [
-  "User interviews",
-  "Observation and feedback",
-  "Problem identification",
-  "Competitive analysis",
-  "Opportunity definition",
-  "Prioritization",
-  "Design and validation",
-  "Delivery and iteration",
-];
-
-const roleAreas = [
-  {
-    title: "Product strategy",
-    copy: "Vision, roadmap, prioritization, requirements, planning, and stakeholder alignment.",
-  },
-  {
-    title: "Discovery and research",
-    copy: "Creator and advertiser interviews, product feedback, market research, and competitive analysis.",
-  },
-  {
-    title: "Product and UX",
-    copy: "Journeys, flows, information architecture, design-system direction, and validation.",
-  },
-  {
-    title: "Delivery",
-    copy: "Cross-functional planning, engineering collaboration, QA, UAT, release planning, and iteration.",
-  },
-];
-
 const initiatives = [
   {
     number: "01",
-    title: "Product and design-system transformation",
-    problem:
-      "The product had accumulated inconsistent patterns and repeated design decisions.",
-    approach:
-      "Research → UX exploration → reusable foundation → engineering collaboration → implementation",
+    title: "Design-system foundation",
+    problem: "Inconsistent patterns slowed design and engineering.",
     contribution:
-      "Led product direction and worked with UX to establish a coherent foundation across mobile and web.",
+      "Set product direction with UX for a reusable foundation across mobile and web.",
   },
   {
     number: "02",
     title: "Creator experience",
-    problem:
-      "Creators needed clearer ways to discover, understand, and participate in campaigns.",
-    approach:
-      "Interviews → journey mapping → product prioritization → development → QA and UAT",
+    problem: "Creators struggled to find, understand, and join campaigns.",
     contribution:
-      "Owned product direction with UX, Engineering, and QA across the creator experience.",
+      "Turned interviews into journeys and priorities, then shipped with Engineering and QA.",
   },
   {
     number: "03",
     title: "Advertiser experience",
-    problem:
-      "Brands needed effective workflows for creating and managing creator campaigns.",
-    approach:
-      "Advertiser research → competitive analysis → workflow mapping → product definition → delivery",
+    problem: "Brands needed simpler campaign creation and management.",
     contribution:
-      "Led product development across the advertiser web platform.",
+      "Mapped advertiser workflows and led delivery of the web platform.",
   },
 ];
 
 const outcomes = [
-  "Established a reusable design foundation",
-  "Improved consistency across the product",
-  "Strengthened product discovery and research practices",
-  "Built stronger UX and QA ownership",
-  "Supported the move toward internally managed software development",
-  "Created clearer collaboration across Product, UX, QA, Engineering, and Data",
+  "A reusable design foundation",
+  "More consistent creator and advertiser experiences",
+  "Research built into product decisions",
+  "Clearer UX and QA ownership as delivery moved in-house",
 ];
 
 const creatorScreens = [
@@ -157,7 +116,7 @@ export function WowziCaseStudy() {
             <span>Wowzi</span>
           </div>
           <div className={styles.heroMeta}>
-            <p className="eyebrow">Lead Product Manager case study</p>
+            <p className="eyebrow">Product leadership case study</p>
             <a
               className="text-link"
               href="https://www.wowzi.co/"
@@ -170,28 +129,28 @@ export function WowziCaseStudy() {
         </div>
         <div className={styles.heroGrid}>
           <h1 className={`display ${styles.heroTitle}`}>
-            Evolving creator commerce for scale.
+            Turning creator and brand workflows into product.
           </h1>
           <div className={styles.heroCopy}>
             <p>
-              Wowzi connects African creators and brands at scale. I helped
-              evolve the product and how it was built through research,
-              strategy, UX leadership, and cross-functional delivery.
+              Wowzi connects African creators and brands. I turned what
+              creators and advertisers told us into scoped product decisions,
+              then delivered them alongside engineers, UX, and QA.
             </p>
           </div>
         </div>
         <dl className={styles.metadata}>
           <div>
             <dt>Role</dt>
-            <dd>Lead Product Manager</dd>
+            <dd>Lead Product Manager, reporting to the CEO, then CTO</dd>
           </div>
           <div>
             <dt>Product</dt>
             <dd>Creator mobile app + advertiser web platform</dd>
           </div>
           <div>
-            <dt>Focus</dt>
-            <dd>Strategy · Research · UX · Team leadership</dd>
+            <dt>Team</dt>
+            <dd>3 UX · 2 QA; Engineering and Data as partners</dd>
           </div>
         </dl>
       </header>
@@ -199,10 +158,7 @@ export function WowziCaseStudy() {
       <section className={`site-shell ${styles.scaleSection}`}>
         <div className={styles.scaleIntro}>
           <p className="eyebrow">Wowzi at scale</p>
-          <p>
-            Company-level figures describe the environment I worked within, not
-            individual achievements.
-          </p>
+          <p>Company-level figures, not personal outcomes.</p>
         </div>
         <dl className={styles.scaleGrid}>
           {scale.map(([value, label]) => (
@@ -216,82 +172,30 @@ export function WowziCaseStudy() {
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="01 · The challenge"
-          title="Evolve the product—and the way it was built."
+          eyebrow="01 · Listening and scoping"
+          title="Start with what users were struggling with."
         />
         <div className={styles.challengeGrid}>
           <article>
-            <p className="eyebrow">Product</p>
-            <h3>An established experience carrying growing complexity.</h3>
-            <ul>
-              <li>Inconsistent UI and interaction patterns</li>
-              <li>No cohesive design system</li>
-              <li>Creator and advertiser journeys needing continued improvement</li>
-              <li>Discovery and research needing a stronger role in decisions</li>
-            </ul>
+            <p className="eyebrow">Inputs</p>
+            <h3>Interviews, usability feedback, competitive research, and product data.</h3>
           </article>
           <article>
-            <p className="eyebrow">Organization</p>
-            <h3>A product organization building stronger internal ownership.</h3>
-            <ul>
-              <li>Development primarily delivered through an offshore consultancy</li>
-              <li>A new internal software capability taking shape</li>
-              <li>UX and QA needing clearer internal ownership</li>
-              <li>Product, Engineering, and Data operating as partner functions</li>
-            </ul>
+            <p className="eyebrow">Constraint</p>
+            <h3>Delivery moving from a consultancy to an internal team.</h3>
           </article>
         </div>
-        <div className={styles.transformation}>
-          <span>Established product</span>
-          <span>Research + strategy</span>
-          <span>Reusable design foundation</span>
-          <span>Internally owned delivery</span>
-        </div>
       </section>
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="02 · My role"
-          title="Product direction from discovery through delivery."
-        />
-        <div className={styles.roleIntro}>
-          <p>
-            I owned product direction and delivery across the creator mobile
-            application and advertiser web platform, initially reporting to the
-            CEO and later to the CTO as the organization evolved.
-          </p>
-          <div>
-            <strong>Direct team</strong>
-            <span>3 UX Designers · 2 QA Engineers</span>
-            <small>
-              Engineering and Data were cross-functional partners, not direct
-              reports.
-            </small>
-          </div>
-        </div>
-        <div className={styles.roleGrid}>
-          {roleAreas.map((area) => (
-            <article key={area.title}>
-              <h3>{area.title}</h3>
-              <p>{area.copy}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className={`site-shell ${styles.section}`}>
-        <SectionHeader
-          eyebrow="03 · Understanding the marketplace"
+          eyebrow="02 · The workflows"
           title="Two sides, one connected product."
         />
         <div className={styles.marketplace}>
           <article>
             <p className="eyebrow">Creators</p>
             <h3>Discover → Apply → Participate → Submit → Earn</h3>
-            <p>
-              Find relevant opportunities, understand requirements, submit
-              content, follow progress, and understand earnings.
-            </p>
           </article>
           <div aria-hidden="true">
             <span>Wowzi</span>
@@ -300,16 +204,12 @@ export function WowziCaseStudy() {
           <article>
             <p className="eyebrow">Brands</p>
             <h3>Create → Select → Manage → Review → Measure</h3>
-            <p>
-              Define campaigns, select creators, manage execution, review
-              content, and track performance.
-            </p>
           </article>
         </div>
         <div className={styles.productSurfaces}>
           <div className={styles.surfaceHeader}>
             <p className="eyebrow">Creator mobile app</p>
-            <h3>From onboarding to finding the next campaign.</h3>
+            <h3>Onboarding to the next campaign.</h3>
           </div>
           <div className={styles.creatorScreens}>
             {creatorScreens.map((screen) => (
@@ -327,7 +227,7 @@ export function WowziCaseStudy() {
           </div>
           <div className={styles.surfaceHeader}>
             <p className="eyebrow">Advertiser web platform</p>
-            <h3>Campaign setup, creator selection, and performance in one view.</h3>
+            <h3>Setup, selection, and reporting in one place.</h3>
           </div>
           <div className={styles.advertiserScreens}>
             {advertiserScreens.map((screen) => (
@@ -344,46 +244,16 @@ export function WowziCaseStudy() {
             ))}
           </div>
           <p className={styles.screenNote}>
-            Product screens illustrate the creator and advertiser experiences.
-            Sample campaign content is shown as interface context, not as a
-            claimed outcome.
-          </p>
-        </div>
-      </section>
-
-      <section className={`site-shell ${styles.section} ${styles.discovery}`}>
-        <div className={styles.discoveryIntro}>
-          <div>
-            <p className="eyebrow">04 · Discovery</p>
-            <h2 className="display">Evidence, not assumptions.</h2>
-          </div>
-          <p>
-            Creator and advertiser interviews, stakeholder conversations,
-            usability feedback, competitive research, business requirements,
-            and product data informed decisions.
-          </p>
-        </div>
-        <ol className={styles.process}>
-          {discoveryProcess.map((step, index) => (
-            <li key={step}>
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              {step}
-            </li>
-          ))}
-        </ol>
-        <div className={styles.competitiveLens}>
-          <p className="eyebrow">Competitive lens</p>
-          <p>
-            Creator discovery · Campaign creation · Onboarding · Campaign
-            management · Content submission · Payments · Analytics
+            Sample campaign content is interface context, not a claimed
+            outcome.
           </p>
         </div>
       </section>
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="05 · Key initiatives"
-          title="Three connected areas of product leadership."
+          eyebrow="03 · Decisions and delivery"
+          title="What we built."
         />
         <div className={styles.initiativeGrid}>
           {initiatives.map((initiative) => (
@@ -395,11 +265,7 @@ export function WowziCaseStudy() {
                 <p>{initiative.problem}</p>
               </div>
               <div>
-                <strong>Approach</strong>
-                <p>{initiative.approach}</p>
-              </div>
-              <div>
-                <strong>My contribution</strong>
+                <strong>My part</strong>
                 <p>{initiative.contribution}</p>
               </div>
             </article>
@@ -409,8 +275,8 @@ export function WowziCaseStudy() {
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="06 · Impact"
-          title="Stronger foundations for product and delivery."
+          eyebrow="04 · Results"
+          title="Stronger foundations."
         />
         <ul className={styles.outcomeGrid}>
           {outcomes.map((outcome) => (
@@ -418,22 +284,10 @@ export function WowziCaseStudy() {
           ))}
         </ul>
         <p className={styles.impactNote}>
-          These are qualitative outcomes. No individual product metric is
-          claimed without a verified source.
+          Qualitative outcomes; no individual metrics are claimed.
         </p>
       </section>
 
-      <section className={`site-shell ${styles.closing}`}>
-        <p className="eyebrow">Closing reflection</p>
-        <blockquote>
-          At Wowzi, my role evolved beyond managing a roadmap. I helped shape
-          the product, the product team, and the way the organization built
-          software.
-        </blockquote>
-        <Link className="button button-primary" href="/work">
-          Back to all work
-        </Link>
-      </section>
       <RelatedWork currentSlug="creator-commerce" />
     </main>
   );

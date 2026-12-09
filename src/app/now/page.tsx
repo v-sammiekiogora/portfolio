@@ -19,7 +19,7 @@ export default function NowPage() {
       <PageHeader
         eyebrow="Now · Updated September 2026"
         title="What I’m up to"
-        intro="I’m raising a young family and making room for learning, building, and a life beyond work."
+        intro="Raising a young family, learning, and building."
       />
       <section className="site-shell pb-16 sm:pb-24">
         <Currently />

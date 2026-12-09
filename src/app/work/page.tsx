@@ -23,7 +23,7 @@ const projects = [
     title: "AutoBuddy",
     eyebrow: "Product · UX · Africa",
     summary:
-      "A mobile-first automotive garage management concept designed with African contexts in mind.",
+      "Garage field research turned into a tested prototype.",
     status: "Published case study",
     href: "/work/autobuddy",
   },
@@ -46,8 +46,8 @@ export default function WorkPage() {
             Work<span className="text-accent">.</span>
           </h1>
           <p>
-            Product stories spanning creator commerce and automotive
-            services—shared with the context and evidence available.
+            Customer workflows turned into product, with the evidence
+            available.
           </p>
         </div>
       </header>

@@ -12,15 +12,14 @@ export function Hero() {
           Hi, I’m Sammy<span className="text-accent">.</span>
         </h1>
         <p className="display hero-statement">
-          I build products at the intersection of technology, data, AI and
-          people.
+          I turn user and customer workflows into solutions that work.
         </p>
         <p className="hero-intro">
-          Experience across software, QA, product management, UX, data, AI,
-          developer experiences, and technology platforms.
+          Listen, scope the real problem, make the technical trade-offs
+          clear, then build and test with the people who use it.
         </p>
         <p className="hero-focus">
-          Currently shaping how developers discover and learn on GitHub.
+          Currently working on GitHub Learn.
         </p>
         <div className="button-row">
           <Link className="button button-primary" href="/work">

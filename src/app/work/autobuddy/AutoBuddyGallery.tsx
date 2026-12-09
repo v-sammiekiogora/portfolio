@@ -10,7 +10,7 @@ const galleryItems = [
   {
     title: "Popular Services across devices",
     description:
-      "The PWA concept brought the same garage workspace to larger screens while keeping recurring services close to the repair-order flow.",
+      "The same workspace on larger screens.",
     alt: "Desktop AutoBuddy dashboard showing performance cards, repair-order actions, and Popular Services",
     src: "/work/autobuddy/dashboard-popular-services-desktop.png",
     width: 1921,
@@ -20,7 +20,7 @@ const galleryItems = [
   {
     title: "Choose a service",
     description:
-      "A focused step connects the selected vehicle to a reusable service before assigning a mechanic.",
+      "Pick a reusable service for the vehicle.",
     alt: "AutoBuddy Choose Service screen listing service options for a selected vehicle",
     src: "/work/autobuddy/choose-service.png",
     width: 410,
@@ -30,7 +30,7 @@ const galleryItems = [
   {
     title: "Confirm the repair order",
     description:
-      "Service, mechanics, notes, and spare parts come together for a final review.",
+      "Review service, mechanics, and parts.",
     alt: "AutoBuddy repair-order confirmation screen showing service, assigned mechanics, note, and spare parts",
     src: "/work/autobuddy/repair-order-confirmation.png",
     width: 408,

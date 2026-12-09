@@ -11,7 +11,7 @@ export const site = {
   autobuddy:
     "https://medium.com/design-bootcamp/ux-case-study-designing-an-auto-garage-mobile-app-4abc11be152f",
   description:
-    "Sammy Mati builds products at the intersection of technology, data, AI, and people.",
+    "Sammy Mati turns user and customer workflows into solutions that work.",
 };
 
 export const waysOfWorking = [
@@ -39,11 +39,9 @@ export const waysOfWorking = [
 
 export const expertise = [
   "Product leadership",
+  "Discovery and scoping",
   "Developer experiences",
-  "Product discovery",
   "UX and information architecture",
-  "Data-informed decisions",
-  "AI and learning experiences",
-  "Software and quality assurance",
-  "Technology platforms",
+  "Data and AI",
+  "Software and QA",
 ];

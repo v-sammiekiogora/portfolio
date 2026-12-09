@@ -11,7 +11,7 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const metadata: Metadata = {
   title: "AutoBuddy product and UX case study",
   description:
-    "How Sammy Mati explored a connected digital workspace for independent auto garages through product discovery, UX research, prototyping, and usability testing.",
+    "How Sammy Mati turned independent auto-garage workflows into a usability-tested product prototype.",
   alternates: {
     canonical: `${site.url}/work/autobuddy`,
   },
@@ -24,36 +24,26 @@ const evidence = [
   ["Field insights", "Customers, mechanics, and owners"],
 ];
 
-const productProcess = [
-  "Research",
-  "Insights",
-  "Opportunities",
-  "Information architecture",
-  "Prototype",
-  "Test",
-  "Iterate",
-];
-
 const workflows = [
   {
     number: "01",
     title: "Repair Orders",
-    copy: "Follow jobs from customer and vehicle intake through completion.",
+    copy: "Track jobs from intake to completion.",
   },
   {
     number: "02",
     title: "Inventory",
-    copy: "Keep parts, stock levels, and usage connected to the work.",
+    copy: "Tie parts and stock to the work.",
   },
   {
     number: "03",
     title: "Popular Services",
-    copy: "Reuse service packages instead of rebuilding common work each time.",
+    copy: "Reuse common service packages.",
   },
   {
     number: "04",
     title: "Business Overview",
-    copy: "Create visibility across the operation from one workspace.",
+    copy: "See the whole operation at a glance.",
   },
 ];
 
@@ -64,30 +54,18 @@ const taskTimes = [
   ["Book new inventory", "75s"],
 ];
 
-const contributions = [
-  "Product discovery",
-  "User research",
-  "Problem definition",
-  "Competitive analysis",
-  "Information architecture",
-  "UX/UI design",
-  "Prototyping",
-  "Usability testing",
-  "Product iteration",
-];
-
 const lessons = [
   {
     title: "Start with workflow, not screen",
-    copy: "Understanding how the garage operated made it possible to design the relationships between tasks before deciding how any single screen should work.",
+    copy: "Map how tasks connect before designing any one screen.",
   },
   {
     title: "Test product, not assumptions",
-    copy: "Task completion showed that the core flows worked, while observation revealed where the product model still needed to change.",
+    copy: "Tasks passed; observation still changed the model.",
   },
   {
-    title: "Good products reduce repeated decisions",
-    copy: "Popular Services turned recurring work into reusable setup, reducing the need to reconstruct pricing, taxes, inventory, and labor each time.",
+    title: "Reduce repeated decisions",
+    copy: "Make recurring work reusable setup.",
   },
 ];
 
@@ -119,7 +97,7 @@ export default function AutoBuddyPage() {
               AutoBuddy · Product / UX case study
             </p>
             <h1 className={`display ${styles.heroTitle}`}>
-              Turning an auto-garage&apos;s everyday operations into one product.
+              Turning garage workflows into a tested prototype.
             </h1>
           </div>
           <figure className={styles.heroVisual}>
@@ -135,47 +113,36 @@ export default function AutoBuddyPage() {
         </div>
         <div className={styles.heroCopy}>
           <p>
-            I explored how independent auto garages could move from fragmented,
-            manual workflows to a more connected digital workspace for managing
-            customers, vehicles, repairs, inventory and payments.
-          </p>
-          <p>
-            I owned the product exploration from research and problem definition
-            through UX, prototyping and usability testing.
+            I researched how independent garages handle customers, vehicles,
+            repairs, inventory, and payments, then scoped, prototyped, and
+            tested one connected workspace. I owned it end to end.
           </p>
         </div>
         <dl className={styles.metadataStrip}>
           <div>
             <dt>Shape</dt>
-            <dd>0 → 1 product concept</dd>
+            <dd>0 → 1 concept and prototype</dd>
           </div>
           <div>
             <dt>Practice</dt>
-            <dd>Product discovery, UX research, prototyping</dd>
+            <dd>Field research, scoping, prototyping, testing</dd>
           </div>
           <div>
-            <dt>Core question</dt>
-            <dd>How might we make running an auto garage simpler?</dd>
+            <dt>Question</dt>
+            <dd>How might running a garage be simpler?</dd>
           </div>
         </dl>
       </header>
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="01 · Understanding the work"
-          title="Understanding what actually happens inside a garage."
+          eyebrow="01 · Listening"
+          title="What actually happens inside a garage."
         />
         <div className={styles.sectionBody}>
           <p className={styles.lead}>
-            Before designing, I needed to understand the operation: the people
-            doing the work, the workflows they followed, and the tools already in
-            use.
-          </p>
-          <p>
-            Interviews, a survey, competitive analysis, and field insights
-            revealed a fragmented environment where customers, mechanics, owners,
-            and records were often connected through manual or disconnected
-            processes.
+            Customers, mechanics, owners, and records were linked by manual,
+            disconnected processes.
           </p>
         </div>
         <dl className={styles.evidenceGrid}>
@@ -190,37 +157,12 @@ export default function AutoBuddyPage() {
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="02 · From research to product"
-          title="Turning messy workflows into a product system."
+          eyebrow="02 · Scoping"
+          title="Connect the work, don’t just digitize tasks."
         />
         <p className={`${styles.lead} ${styles.narrowCopy}`}>
-          The research helped identify the core areas that needed to connect,
-          rather than treating every garage task as a separate feature.
-        </p>
-        <ol className={styles.process} aria-label="Product design process">
-          {productProcess.map((step, index) => (
-            <li key={step}>
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              {step}
-            </li>
-          ))}
-        </ol>
-        <p className={styles.callout}>
-          The goal was not simply to digitize individual tasks. It was to shape a
-          connected workspace around garage operations.
-        </p>
-      </section>
-
-      <section className={`site-shell ${styles.section}`}>
-        <SectionHeader
-          eyebrow="03 · Designing the experience"
-          title="From fragmented workflows to one workspace."
-        />
-        <p className={`${styles.lead} ${styles.narrowCopy}`}>
-          I translated the product system into a mobile-first experience that
-          brought the operation&apos;s recurring workflows closer together. The
-          idea was to build AutoBuddy as a progressive web app (PWA), allowing
-          the same connected workspace to adapt across desktop and mobile.
+          Four workflows had to connect. I scoped them as one mobile-first
+          progressive web app that also works on desktop.
         </p>
         <div className={styles.workflowGrid}>
           {workflows.map((workflow) => (
@@ -228,7 +170,6 @@ export default function AutoBuddyPage() {
               <span>{workflow.number}</span>
               <h3>{workflow.title}</h3>
               <p>{workflow.copy}</p>
-              <small>Design concept explored in the original case study</small>
             </article>
           ))}
         </div>
@@ -237,18 +178,17 @@ export default function AutoBuddyPage() {
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="04 · Usability testing"
-          title="Testing didn’t just validate the design. It changed it."
+          eyebrow="03 · Testing"
+          title="Testing changed the design."
         />
         <div className={styles.testIntro}>
           <p className={styles.lead}>
-            Three participants who had worked in or owned an auto repair or
-            maintenance business in the prior 12 months completed a remote,
-            moderated Think Aloud test using Figma Mirror and Lookback.
+            Three people with recent garage experience completed a remote,
+            moderated think-aloud test.
           </p>
           <p>
-            All assigned key tasks were completed. The overall System Usability
-            Scale result was described as “good”; no numeric score was reported.
+            All key tasks were completed. Usability was rated “good”; no
+            numeric score was reported.
           </p>
         </div>
         <dl className={styles.timeGrid}>
@@ -274,46 +214,24 @@ export default function AutoBuddyPage() {
           </div>
           <div>
             <span>New flow</span>
-            <p>Select service → automatically configure repair order.</p>
+            <p>Service → configured repair order.</p>
           </div>
         </div>
         <div className={styles.iterationCopy}>
           <p>
-            Popular Services became the main iteration story. Testing exposed an
-            opportunity to preconfigure pricing, taxes, inventory changes and
-            charges, and labor charges for repeated work.
+            Popular Services preconfigures pricing, taxes, parts, and labor.
+            Other fixes:
           </p>
           <ul>
-            <li>Make progress through a task more visible.</li>
-            <li>Prevent errors around the floating create-order action.</li>
-            <li>Improve access to help and documentation.</li>
+            <li>Clearer task progress.</li>
+            <li>Safer floating create-order action.</li>
+            <li>Easier access to help.</li>
           </ul>
         </div>
       </section>
 
       <section className={`site-shell ${styles.section}`}>
-        <SectionHeader eyebrow="05 · My contribution" title="Across the product loop." />
-        <div className={styles.contributionGrid}>
-          <div>
-            <p className={styles.lead}>
-              I worked across the lifecycle, connecting research, product
-              definition, interaction design, and validation rather than treating
-              design as a standalone phase.
-            </p>
-            <p className={styles.evidenceLoop}>
-              Research → Insight → Opportunity → Prototype → Test → Iteration
-            </p>
-          </div>
-          <ul>
-            {contributions.map((contribution) => (
-              <li key={contribution}>{contribution}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className={`site-shell ${styles.section}`}>
-        <SectionHeader eyebrow="06 · What I learned" title="Three lessons I carried forward." />
+        <SectionHeader eyebrow="04 · Lessons" title="What I carried forward." />
         <div className={styles.lessonGrid}>
           {lessons.map((lesson, index) => (
             <article key={lesson.title}>
@@ -329,7 +247,7 @@ export default function AutoBuddyPage() {
         <div>
           <p className="eyebrow">Original case study</p>
           <h2 className={`display ${styles.closingTitle}`}>
-            Want to explore the original research and design process?
+            The full research and design process.
           </h2>
         </div>
         <a
@@ -338,7 +256,7 @@ export default function AutoBuddyPage() {
           target="_blank"
           rel="noreferrer"
         >
-          Read the original AutoBuddy case study on Medium ↗
+          Read it on Medium ↗
         </a>
       </section>
       <RelatedWork currentSlug="autobuddy" />

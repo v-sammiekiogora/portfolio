@@ -29,16 +29,13 @@ export type WorkItem = {
   sections: WorkSection[];
 };
 
-const evidencePlaceholder =
-  "Evidence, examples, and Sammy’s specific contribution to be added.";
-
 export const workItems: WorkItem[] = [
   {
     slug: "creator-commerce",
     title: "Wowzi",
     eyebrow: "Lead Product Management · Creator commerce",
     summary:
-      "Evolving an established two-sided creator-commerce platform—and the way it was built.",
+      "Creator and brand workflows turned into product, delivered with engineers.",
     status: "Published case study",
     themes: [
       "Product strategy",
@@ -48,62 +45,31 @@ export const workItems: WorkItem[] = [
       "Cross-functional delivery",
     ],
     featured: true,
-    sections: createPlaceholderSections(),
+    sections: [],
   },
   {
     slug: "b2b-saas-product-work",
     title: "B2B / SaaS Product Work",
     eyebrow: "Product · Technology platforms",
     summary:
-      "A future synthesis of relevant product work, without compressing distinct projects into invented outcomes.",
+      "Platform product work, to be written up with evidence.",
     status: "Story in progress",
     themes: ["Projects to confirm", "Timeline to add", "Evidence to add"],
     featured: true,
-    sections: createPlaceholderSections(),
+    sections: [],
   },
   {
     slug: "career-product-journey",
     title: "Career / Product Journey",
     eyebrow: "Software · QA · Product · Data · AI",
     summary:
-      "A reflective story about moving across disciplines and what each one added to Sammy’s product practice.",
+      "How software, QA, product, data, and AI shaped one practice.",
     status: "Story in progress",
     themes: ["Dates to add", "Roles to confirm", "Transitions to document"],
     featured: true,
-    sections: createPlaceholderSections(),
+    sections: [],
   },
 ];
-
-function createPlaceholderSections(): WorkSection[] {
-  return [
-    { id: "context", title: "Context", placeholder: evidencePlaceholder },
-    { id: "problem", title: "Problem", placeholder: evidencePlaceholder },
-    { id: "role", title: "Role", placeholder: evidencePlaceholder },
-    { id: "approach", title: "Approach", placeholder: evidencePlaceholder },
-    {
-      id: "decisions",
-      title: "Key decisions",
-      placeholder: evidencePlaceholder,
-    },
-    {
-      id: "collaboration",
-      title: "Collaboration",
-      placeholder: evidencePlaceholder,
-    },
-    {
-      id: "change",
-      title: "What changed",
-      placeholder: evidencePlaceholder,
-    },
-    {
-      id: "results",
-      title: "Results",
-      placeholder:
-        "[Outcome or metric to be added. No result is claimed until it can be sourced.]",
-    },
-    { id: "lessons", title: "Lessons", placeholder: evidencePlaceholder },
-  ];
-}
 
 export function getWorkItem(slug: string) {
   return workItems.find((item) => item.slug === slug);

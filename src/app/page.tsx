@@ -103,13 +103,14 @@ export default function Home() {
           <article className="work-list-item">
             <span>02</span>
             <div>
-              <p className="eyebrow">Product · UX · Africa</p>
+              <p className="eyebrow">Product · Africa</p>
               <h3>
                 <Link href="/work/autobuddy">AutoBuddy</Link>
               </h3>
             </div>
             <p>
-              Garage field research turned into a tested prototype.
+              Field discovery with garages, shaped into a tested product
+              concept.
             </p>
             <Link
               className="work-list-arrow"
@@ -133,7 +134,9 @@ export default function Home() {
         <div>
           <p className="eyebrow">Right now</p>
           <h2 className="display compact-title">GitHub Learn.</h2>
-          <p className="compact-copy">How developers find what to learn next.</p>
+          <p className="compact-copy">
+            How developers find what to learn next.
+          </p>
           <Link className="text-link compact-link" href="/now">
             What I’m up to →
           </Link>

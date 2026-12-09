@@ -6,16 +6,15 @@ const projects = [
     slug: "creator-commerce",
     title: "Wowzi",
     eyebrow: "Lead Product Management · Creator commerce",
-    summary:
-      "Creator and brand workflows turned into product.",
+    summary: "Creator and brand workflows turned into product.",
     href: "/work/creator-commerce",
   },
   {
     slug: "autobuddy",
     title: "AutoBuddy",
-    eyebrow: "Product · UX · Africa",
+    eyebrow: "Product · Africa",
     summary:
-      "Garage field research turned into a tested prototype.",
+      "Field discovery with garages, shaped into a tested product concept.",
     href: "/work/autobuddy",
   },
 ];

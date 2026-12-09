@@ -5,89 +5,44 @@ import styles from "./WowziCaseStudy.module.css";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-const scale = [
-  ["200K+", "Creators onboarded"],
-  ["$6M+", "Earned by African influencers"],
-  ["$3M+", "Funding raised"],
-  ["Global brands", "Coca-Cola · WPP · Mastercard · Netflix · P&G"],
+const outcomes = [
+  "A reusable design foundation",
+  "Consistent experiences on both sides",
+  "Research-led product decisions",
 ];
 
-const initiatives = [
+const decisions = [
   {
     number: "01",
-    title: "Design-system foundation",
-    problem: "Inconsistent patterns slowed design and engineering.",
-    contribution:
-      "Set product direction with UX for a reusable foundation across mobile and web.",
+    title: "Foundation before features",
+    copy: "One design foundation for both products, for speed and consistency.",
   },
   {
     number: "02",
-    title: "Creator experience",
-    problem: "Creators struggled to find, understand, and join campaigns.",
-    contribution:
-      "Turned interviews into journeys and priorities, then shipped with Engineering and QA.",
+    title: "Research sets priorities",
+    copy: "Creator and advertiser interviews decided what came next.",
   },
   {
     number: "03",
-    title: "Advertiser experience",
-    problem: "Brands needed simpler campaign creation and management.",
-    contribution:
-      "Mapped advertiser workflows and led delivery of the web platform.",
+    title: "Clear team ownership",
+    copy: "Clear design and QA roles, so the team could deliver on its own.",
   },
-];
-
-const outcomes = [
-  "A reusable design foundation",
-  "More consistent creator and advertiser experiences",
-  "Research built into product decisions",
-  "Clearer UX and QA ownership as delivery moved in-house",
 ];
 
 const creatorScreens = [
   {
     src: "/work/wowzi/creator-verification.png",
     alt: "Wowzi creator app identity-verification flow",
-    caption: "Creator verification",
     height: 1315,
   },
   {
     src: "/work/wowzi/creator-socials.png",
     alt: "Wowzi creator app screen for linking social profiles",
-    caption: "Social profile setup",
-    height: 1314,
-  },
-  {
-    src: "/work/wowzi/creator-jobs.png",
-    alt: "Wowzi creator app showing available campaign opportunities",
-    caption: "Campaign discovery",
     height: 1314,
   },
 ];
 
-const advertiserScreens = [
-  {
-    src: "/work/wowzi/advertiser-campaign-creation.jpg",
-    alt: "Wowzi advertiser platform showing creator discovery and selection for a new campaign",
-    caption: "Creator discovery and campaign setup",
-    width: 1600,
-    height: 1194,
-  },
-  {
-    src: "/work/wowzi/advertiser-campaign-reporting.jpg",
-    alt: "Wowzi advertiser platform campaign reporting interface",
-    caption: "Campaign reporting and creator performance",
-    width: 1600,
-    height: 1341,
-  },
-];
-
-function SectionHeader({
-  eyebrow,
-  title,
-}: {
-  eyebrow: string;
-  title: string;
-}) {
+function SectionHeader({ eyebrow, title }: { eyebrow: string; title: string }) {
   return (
     <div className={styles.sectionHeader}>
       <p className="eyebrow">{eyebrow}</p>
@@ -129,145 +84,65 @@ export function WowziCaseStudy() {
         </div>
         <div className={styles.heroGrid}>
           <h1 className={`display ${styles.heroTitle}`}>
-            Turning creator and brand workflows into product.
+            Leading product for a two-sided marketplace.
           </h1>
           <div className={styles.heroCopy}>
             <p>
-              Wowzi connects African creators and brands. I turned what
-              creators and advertisers told us into scoped product decisions,
-              then delivered them alongside engineers, UX, and QA.
+              Wowzi connects African creators with brands. I led product across
+              its creator app and advertiser platform.
             </p>
           </div>
         </div>
         <dl className={styles.metadata}>
           <div>
             <dt>Role</dt>
-            <dd>Lead Product Manager, reporting to the CEO, then CTO</dd>
+            <dd>Lead Product Manager</dd>
           </div>
           <div>
-            <dt>Product</dt>
-            <dd>Creator mobile app + advertiser web platform</dd>
-          </div>
-          <div>
-            <dt>Team</dt>
-            <dd>3 UX · 2 QA; Engineering and Data as partners</dd>
+            <dt>Reported to</dt>
+            <dd>The founder</dd>
           </div>
         </dl>
       </header>
 
-      <section className={`site-shell ${styles.scaleSection}`}>
-        <div className={styles.scaleIntro}>
-          <p className="eyebrow">Wowzi at scale</p>
-          <p>Company-level figures, not personal outcomes.</p>
-        </div>
-        <dl className={styles.scaleGrid}>
-          {scale.map(([value, label]) => (
-            <div key={value}>
-              <dt>{value}</dt>
-              <dd>{label}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
       <section className={`site-shell ${styles.section}`}>
-        <SectionHeader
-          eyebrow="01 · Listening and scoping"
-          title="Start with what users were struggling with."
-        />
+        <SectionHeader eyebrow="01 · Problem" title="Two sides, one product." />
         <div className={styles.challengeGrid}>
           <article>
-            <p className="eyebrow">Inputs</p>
-            <h3>Interviews, usability feedback, competitive research, and product data.</h3>
-          </article>
-          <article>
-            <p className="eyebrow">Constraint</p>
-            <h3>Delivery moving from a consultancy to an internal team.</h3>
-          </article>
-        </div>
-      </section>
-
-      <section className={`site-shell ${styles.section}`}>
-        <SectionHeader
-          eyebrow="02 · The workflows"
-          title="Two sides, one connected product."
-        />
-        <div className={styles.marketplace}>
-          <article>
             <p className="eyebrow">Creators</p>
-            <h3>Discover → Apply → Participate → Submit → Earn</h3>
+            <h3>Struggled to find and join campaigns.</h3>
           </article>
-          <div aria-hidden="true">
-            <span>Wowzi</span>
-            <small>Marketplace</small>
-          </div>
           <article>
             <p className="eyebrow">Brands</p>
-            <h3>Create → Select → Manage → Review → Measure</h3>
+            <h3>Needed simpler campaign management.</h3>
           </article>
         </div>
-        <div className={styles.productSurfaces}>
-          <div className={styles.surfaceHeader}>
-            <p className="eyebrow">Creator mobile app</p>
-            <h3>Onboarding to the next campaign.</h3>
-          </div>
-          <div className={styles.creatorScreens}>
-            {creatorScreens.map((screen) => (
-              <figure key={screen.src}>
-                <Image
-                  alt={screen.alt}
-                  height={screen.height}
-                  sizes="(min-width: 850px) 24vw, 65vw"
-                  src={`${basePath}${screen.src}`}
-                  width={650}
-                />
-                <figcaption>{screen.caption}</figcaption>
-              </figure>
-            ))}
-          </div>
-          <div className={styles.surfaceHeader}>
-            <p className="eyebrow">Advertiser web platform</p>
-            <h3>Setup, selection, and reporting in one place.</h3>
-          </div>
-          <div className={styles.advertiserScreens}>
-            {advertiserScreens.map((screen) => (
-              <figure key={screen.src}>
-                <Image
-                  alt={screen.alt}
-                  height={screen.height}
-                  sizes="(min-width: 850px) 45vw, calc(100vw - 2rem)"
-                  src={`${basePath}${screen.src}`}
-                  width={screen.width}
-                />
-                <figcaption>{screen.caption}</figcaption>
-              </figure>
-            ))}
-          </div>
-          <p className={styles.screenNote}>
-            Sample campaign content is interface context, not a claimed
-            outcome.
-          </p>
+        <div className={styles.creatorScreens}>
+          {creatorScreens.map((screen) => (
+            <figure key={screen.src}>
+              <Image
+                alt={screen.alt}
+                height={screen.height}
+                sizes="(min-width: 850px) 24vw, 65vw"
+                src={`${basePath}${screen.src}`}
+                width={650}
+              />
+            </figure>
+          ))}
         </div>
       </section>
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="03 · Decisions and delivery"
-          title="What we built."
+          eyebrow="02 · Decisions"
+          title="Where I set direction."
         />
         <div className={styles.initiativeGrid}>
-          {initiatives.map((initiative) => (
-            <article key={initiative.title}>
-              <span>{initiative.number}</span>
-              <h3>{initiative.title}</h3>
-              <div>
-                <strong>Problem</strong>
-                <p>{initiative.problem}</p>
-              </div>
-              <div>
-                <strong>My part</strong>
-                <p>{initiative.contribution}</p>
-              </div>
+          {decisions.map((decision) => (
+            <article key={decision.title}>
+              <span>{decision.number}</span>
+              <h3>{decision.title}</h3>
+              <p>{decision.copy}</p>
             </article>
           ))}
         </div>
@@ -275,7 +150,7 @@ export function WowziCaseStudy() {
 
       <section className={`site-shell ${styles.section}`}>
         <SectionHeader
-          eyebrow="04 · Results"
+          eyebrow="03 · What changed"
           title="Stronger foundations."
         />
         <ul className={styles.outcomeGrid}>
@@ -283,9 +158,6 @@ export function WowziCaseStudy() {
             <li key={outcome}>{outcome}</li>
           ))}
         </ul>
-        <p className={styles.impactNote}>
-          Qualitative outcomes; no individual metrics are claimed.
-        </p>
       </section>
 
       <RelatedWork currentSlug="creator-commerce" />

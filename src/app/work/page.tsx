@@ -21,9 +21,9 @@ if (!wowzi) {
 const projects = [
   {
     title: "AutoBuddy",
-    eyebrow: "Product · UX · Africa",
+    eyebrow: "Product · Africa",
     summary:
-      "Garage field research turned into a tested prototype.",
+      "Field discovery with garages, shaped into a tested product concept.",
     status: "Published case study",
     href: "/work/autobuddy",
   },
@@ -46,13 +46,15 @@ export default function WorkPage() {
             Work<span className="text-accent">.</span>
           </h1>
           <p>
-            Customer workflows turned into product, with the evidence
-            available.
+            Customer workflows turned into product, with the evidence available.
           </p>
         </div>
       </header>
 
-      <section className="site-shell work-index" aria-labelledby="work-index-title">
+      <section
+        className="site-shell work-index"
+        aria-labelledby="work-index-title"
+      >
         <h2 className="sr-only" id="work-index-title">
           Project archive
         </h2>

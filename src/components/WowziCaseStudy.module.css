@@ -349,7 +349,8 @@
 }
 
 .creatorScreens {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 34rem;
   align-items: end;
   overflow-x: auto;
   padding: 1.5rem;
@@ -553,7 +554,7 @@
 
 @media (min-width: 640px) {
   .metadata {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .scaleGrid {
@@ -574,7 +575,7 @@
   }
 
   .outcomeGrid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 

@@ -80,17 +80,6 @@ export function Navigation() {
                 </li>
               );
             })}
-            <li>
-              <a
-                className="nav-link"
-                href="https://www.linkedin.com/in/sammy-mati/"
-                target="_blank"
-                rel="noreferrer"
-                onClick={closeMenu}
-              >
-                Resume ↗
-              </a>
-            </li>
           </ul>
         </nav>
       </div>

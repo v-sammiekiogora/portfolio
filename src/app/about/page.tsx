@@ -33,7 +33,10 @@ export default function AboutPage() {
             Software, QA, product, UX, data, and AI taught me to see both the
             system and the person using it.
           </p>
-          <p>Today I work on GitHub Learn.</p>
+          <p>
+            Today I work on GitHub Learn, GitHub’s learning platform for all
+            its products.
+          </p>
           <p>
             I’m also drawn to healthcare innovation and to how people learn
             through digital platforms.

@@ -135,7 +135,7 @@ export default function Home() {
           <p className="eyebrow">Right now</p>
           <h2 className="display compact-title">GitHub Learn.</h2>
           <p className="compact-copy">
-            How developers find what to learn next.
+            GitHub’s learning platform for all its products, from Actions and security to Copilot.
           </p>
           <Link className="text-link compact-link" href="/now">
             What I’m up to →

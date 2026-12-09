@@ -7,26 +7,22 @@ export const nowItems: NowItem[] = [
   {
     label: "Building",
     value:
-      "GitHub Learn: how people find what to learn next.",
+      "GitHub Learn: GitHub’s learning platform for all its products, from Actions and security to Copilot.",
   },
   {
     label: "Thinking",
-    value:
-      "Making complexity visible without making products complicated.",
+    value: "Making complexity visible without making products complicated.",
   },
   {
     label: "Learning",
-    value:
-      "Data science, AI, and experimentation.",
+    value: "Data science, AI, and experimentation.",
   },
   {
     label: "Exploring",
-    value:
-      "How AI changes learning.",
+    value: "How AI changes learning.",
   },
   {
     label: "Outside work",
-    value:
-      "Family, farming, football, hiking, travel.",
+    value: "Family, farming, football, hiking, travel.",
   },
 ];

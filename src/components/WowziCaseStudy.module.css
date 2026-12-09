@@ -399,8 +399,14 @@
   object-position: top;
 }
 
-.campaignScreen {
+.productViews {
+  display: grid;
   grid-column: 1 / -1;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.campaignScreen {
   margin: 0;
   border: 1px solid var(--line);
   padding: 0.75rem;
@@ -420,6 +426,20 @@
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+.creatorScreen {
+  max-width: 18rem;
+}
+
+@media (min-width: 850px) {
+  .productViews {
+    grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr);
+  }
+
+  .creatorScreen {
+    max-width: none;
+  }
 }
 
 .screenNote {

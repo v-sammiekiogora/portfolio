@@ -104,18 +104,32 @@ export function WowziCaseStudy() {
             <h3>Needed simpler campaign management.</h3>
           </article>
         </div>
-        <figure className={styles.campaignScreen}>
-          <Image
-            alt="Wowzi campaign setup: filtering and selecting creators by platform, age, gender and location, with personal details redacted"
-            height={1194}
-            sizes="(min-width: 850px) 60vw, 90vw"
-            src={`${basePath}/work/wowzi/advertiser-campaign-creation.jpg`}
-            width={1600}
-          />
-          <figcaption>
-            Campaign setup: brands filter and pick creators
-          </figcaption>
-        </figure>
+        <div className={styles.productViews}>
+          <figure className={styles.campaignScreen}>
+            <Image
+              alt="Wowzi advertiser app: filtering and selecting creators for a new campaign, with personal details redacted"
+              height={1194}
+              sizes="(min-width: 850px) 70vw, 90vw"
+              src={`${basePath}/work/wowzi/advertiser-campaign-creation.jpg`}
+              width={1600}
+            />
+            <figcaption>
+              Advertiser app · Creator discovery and campaign setup
+            </figcaption>
+          </figure>
+          <figure
+            className={`${styles.campaignScreen} ${styles.creatorScreen}`}
+          >
+            <Image
+              alt="Wowzi creator mobile app: linking social media profiles, with personal details redacted"
+              height={1314}
+              sizes="(min-width: 850px) 22vw, 60vw"
+              src={`${basePath}/work/wowzi/creator-socials.png`}
+              width={650}
+            />
+            <figcaption>Creator app · Linking social profiles</figcaption>
+          </figure>
+        </div>
       </section>
 
       <section className={`site-shell ${styles.section}`}>

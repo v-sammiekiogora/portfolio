@@ -34,6 +34,10 @@ export default function AboutPage() {
             system and the person using it.
           </p>
           <p>Today I work on GitHub Learn.</p>
+          <p>
+            I’m also drawn to healthcare innovation and to how people learn
+            through digital platforms.
+          </p>
         </div>
         <dl className="about-facts">
           <div>
